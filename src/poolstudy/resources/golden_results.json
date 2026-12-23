@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "msd_decomposition_closure_tol": 1e-12,
+  "gate_ladder_closure_tol": 1e-12,
+  "aggregate_rows": {
+    "primary_confirmation_J_HU_B32_R0_std": {
+      "population": "Confirmation", "n": 120, "weighting": "source_std", "reference": "R0",
+      "contrast": "H_minus_U_Maximin_minus_Random", "unit": "IQR(ln area)",
+      "estimate": -0.0030602788153279, "ci_lo": -0.0057912661173089, "ci_hi": -0.0002205095110671,
+      "p_raw": 0.0310984451, "p_holm": null
+    },
+    "discovery_J_HU_B32_R0_raw": {
+      "population": "Discovery", "n": 113, "weighting": "equal_weight", "reference": "R0",
+      "contrast": "H_minus_U_Maximin_minus_Random", "unit": "IQR(ln area)",
+      "estimate": -0.0047259474901859, "ci_lo": -0.0082018096659754, "ci_hi": -0.0015508574265974,
+      "p_raw": 0.0025998700, "p_holm": 0.0311984401
+    },
+    "confirmation_J_Q_B32_R0_std": {
+      "population": "Confirmation", "n": 120, "weighting": "source_std", "reference": "R0",
+      "contrast": "Q3_minus_Q0_Maximin_minus_Random", "unit": "IQR(ln area)",
+      "estimate": -0.0048963363423390, "ci_lo": -0.0067983829656169, "ci_hi": -0.0030808220086222,
+      "p_raw": 0.0000499975, "p_holm": 0.0001999900
+    },
+    "confirmation_J_HU_B32_Rfull_std": {
+      "population": "Confirmation", "n": 120, "weighting": "source_std", "reference": "Rfull",
+      "contrast": "H_minus_U_Maximin_minus_Random", "unit": "IQR(ln area)",
+      "estimate": -0.0025387643612609, "ci_lo": -0.0050281484004968, "ci_hi": 0.0000371292,
+      "p_raw": 0.0491975401, "p_holm": null
+    },
+    "discovery_J_HU_B32_Rfull_raw": {
+      "population": "Discovery", "n": 113, "weighting": "equal_weight", "reference": "Rfull",
+      "contrast": "H_minus_U_Maximin_minus_Random", "unit": "IQR(ln area)",
+      "estimate": -0.0038527462714733, "ci_lo": -0.0068206936167695, "ci_hi": -0.0010711555237746,
+      "p_raw": 0.0086495675216239, "p_holm": null
+    },
+    "confirmation_K64_delta_gate_raw": {
+      "population": "Confirmation_K64", "n": 106, "weighting": "equal_weight", "reference": "R0",
+      "contrast": "J_Q_minus_J_F", "unit": "IQR(ln area)",
+      "estimate": -0.0043438473534902, "ci_lo": -0.0074697680460223, "ci_hi": -0.0014558760808532,
+      "p_raw": 0.0065996700, "p_holm": 0.0131993400
+    },
+    "discovery_K64_delta_gate_raw": {
+      "population": "Discovery_K64", "n": 102, "weighting": "equal_weight", "reference": "R0",
+      "contrast": "J_Q_minus_J_F", "unit": "IQR(ln area)",
+      "estimate": -0.0042307638033169, "ci_lo": -0.0075333501724876, "ci_hi": -0.0009206683153365,
+      "p_raw": 0.0121493925, "p_holm": null
+    }
+  }
+}

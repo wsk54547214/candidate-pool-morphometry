@@ -1,0 +1,19 @@
+budget_primary: 32
+budgets_secondary: [16, 64]
+draws_per_condition: 200
+bootstrap_replicates: 20000
+bootstrap_seed: 20261217
+source_weights_std:
+  existing_R1: 0.26548672566371684         # 30 / 113
+  new_expanded_pool: 0.26548672566371684   # 30 / 113
+  TCGA-STAD: 0.4690265486725664            # 53 / 113
+rgb_qc_thresholds:
+  tissue_min: 0.85
+  white_max: 0.20
+  dark_max: 0.05
+  artifact_max: 0.03
+  blue_excess_proxy_min: 0.02
+controlled_pools:
+  capacity: 256
+  Q0_high_count: 128
+  Q3_high_count: 224

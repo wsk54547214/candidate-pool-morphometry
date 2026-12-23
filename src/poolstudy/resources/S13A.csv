@@ -1,0 +1,49 @@
+Group,Stratum,Budget,Threshold,Total,Eligible,Excluded,Median_Uplus,Median_valid_Rplus,J_all_unrestricted_B32_unweighted
+Discovery,"Internal, existing",16,0.5,30,26,4,151.0,601.0,
+Discovery,"Internal, existing",32,0.5,30,20,10,197.5,725.0,-0.005063392667708606
+Discovery,"Internal, existing",64,0.5,30,13,17,262.0,1041.0,
+Discovery,"Internal, existing",16,0.75,30,17,13,160.0,599.0,
+Discovery,"Internal, existing",32,0.75,30,14,16,163.5,619.5,
+Discovery,"Internal, existing",64,0.75,30,10,20,177.0,708.5,
+Discovery,"Internal, expanded",16,0.5,30,25,5,175.0,685.0,
+Discovery,"Internal, expanded",32,0.5,30,23,7,175.0,702.0,-0.010304783745715241
+Discovery,"Internal, expanded",64,0.5,30,16,14,195.5,837.5,
+Discovery,"Internal, expanded",16,0.75,30,22,8,126.5,522.5,
+Discovery,"Internal, expanded",32,0.75,30,17,13,152.0,626.0,
+Discovery,"Internal, expanded",64,0.75,30,10,20,160.0,692.5,
+Discovery,TCGA-STAD,16,0.5,53,49,4,259.0,1028.0,
+Discovery,TCGA-STAD,32,0.5,53,47,6,268.0,1040.0,-0.00137710894317542
+Discovery,TCGA-STAD,64,0.5,53,42,11,275.5,1084.5,
+Discovery,TCGA-STAD,16,0.75,53,44,9,181.0,743.0,
+Discovery,TCGA-STAD,32,0.75,53,40,13,211.5,818.0,
+Discovery,TCGA-STAD,64,0.75,53,32,21,233.5,924.0,
+Discovery,All strata,16,0.5,113,100,13,197.5,817.5,
+Discovery,All strata,32,0.5,113,90,23,218.0,882.0,-0.004725947490185953
+Discovery,All strata,64,0.5,113,71,42,258.0,1034.0,
+Discovery,All strata,16,0.75,113,83,30,160.0,626.0,
+Discovery,All strata,32,0.75,113,71,42,167.0,691.0,
+Discovery,All strata,64,0.75,113,52,61,221.5,831.0,
+Confirmation,"Internal, existing",16,0.5,40,38,2,194.5,808.5,
+Confirmation,"Internal, existing",32,0.5,40,34,6,199.5,820.0,-0.007890447917403311
+Confirmation,"Internal, existing",64,0.5,40,29,11,211.0,849.0,
+Confirmation,"Internal, existing",16,0.75,40,34,6,138.5,572.5,
+Confirmation,"Internal, existing",32,0.75,40,33,7,141.0,582.0,
+Confirmation,"Internal, existing",64,0.75,40,20,20,169.0,721.0,
+Confirmation,"Internal, expanded",16,0.5,20,20,0,113.5,422.5,
+Confirmation,"Internal, expanded",32,0.5,20,12,8,169.0,730.0,-0.0037561465474946604
+Confirmation,"Internal, expanded",64,0.5,20,8,12,196.5,839.5,
+Confirmation,"Internal, expanded",16,0.75,20,15,5,80.0,350.0,
+Confirmation,"Internal, expanded",32,0.75,20,8,12,166.5,735.0,
+Confirmation,"Internal, expanded",64,0.75,20,6,14,196.0,844.5,
+Confirmation,TCGA-STAD,16,0.5,60,57,3,224.0,898.0,
+Confirmation,TCGA-STAD,32,0.5,60,56,4,225.5,900.5,6.766656254502384e-05
+Confirmation,TCGA-STAD,64,0.5,60,46,14,244.0,933.5,
+Confirmation,TCGA-STAD,16,0.75,60,51,9,126.0,509.0,
+Confirmation,TCGA-STAD,32,0.75,60,38,22,175.5,689.5,
+Confirmation,TCGA-STAD,64,0.75,60,25,35,209.0,811.0,
+Confirmation,All strata,16,0.5,120,115,5,194.0,792.0,
+Confirmation,All strata,32,0.5,120,102,18,199.5,832.0,-0.003222340449111035
+Confirmation,All strata,64,0.5,120,83,37,229.0,918.0,
+Confirmation,All strata,16,0.75,120,100,20,129.5,527.5,
+Confirmation,All strata,32,0.75,120,79,41,159.0,613.0,
+Confirmation,All strata,64,0.75,120,51,69,190.0,758.0,
